@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.env
+.ruff_cache/
+build/
+dist/
+
+*.db
+*.db.wal
+results/
+
+data/semviews/raw/
+data/semviews/goemotions/
+baselines/octopus_vision/

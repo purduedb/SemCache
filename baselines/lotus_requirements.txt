@@ -1,0 +1,3 @@
+semviews @ git+https://github.com/semviews/lotus-semviews@b102ced758428a47191a2a83f1890e44bb715e41
+bargain @ git+https://github.com/ucbepic/BARGAIN@3502b1a4ffa33ae5e5e99edecada8a127f222a58
+-c lotus_constraints.txt
